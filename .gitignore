@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Vector DB
+chroma_db/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Model files
+*.bin
+*.safetensors
+*.gguf
+*.h5
+*.pt
+*.pth
+
+# Data
+*.csv
+*.jsonl
+!02_rag_system/data/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+docker-compose.override.yml
